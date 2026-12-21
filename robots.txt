@@ -29,3 +29,5 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://osanprinterrental.hp7.co.kr/sitemap.xml
+
+#DaumWebMasterTool:e28c8a4e7ce8bafe2deb3d54b3b922684594469fa7f0e46aba75ed48aaeb7fe8:52/+Ob5WPIdvMu1wVX31Ew==
